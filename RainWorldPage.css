@@ -1,0 +1,13 @@
+body{
+	background-color: #070705;
+}
+h2,h3,p{
+	font-family: Rodondo;
+	color: #ffffff;
+	font-size: 40px;
+}
+h1{
+	font-family: Rodondo;
+	color: #ffffff;
+	font-size: 100px;
+}
